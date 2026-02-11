@@ -37,10 +37,14 @@ document.getElementById("formLogin").addEventListener("submit", function (e) {
     }
 
     document.getElementById("loginSection").style.display = "none";
-    document.getElementById("mainContent").style.display = "block";
+document.getElementById("mainContent").style.display = "block";
 
-    mostrarPeliculas(peliculas);
-    alert("✅ Bienvenido " + user);
+// Cambiar texto Login por nombre usuario
+document.getElementById("loginText").textContent = user;
+
+mostrarPeliculas(peliculas);
+alert("✅ Bienvenido " + user);
+
 });
 
 // ================= PELÍCULAS =================
